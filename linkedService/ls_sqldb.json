@@ -1,0 +1,17 @@
+{
+	"name": "ls_sqldb",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "sqldbserverpayroll.database.windows.net",
+			"database": "db_nycpayroll",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "azurepayrolluser",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDRBRkUxOTFCLTk3Q0UtNEZGNi1CQkU2LTVDODZBNDJGQjY1Nl9mZDQ0NTRjNi0xMDMwLTRkYjUtYmZmYi03OTc3MDU4MjEwNjEiDQp9"
+		}
+	}
+}
